@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예수님의 진짜 히어로 - 온라인 성경동화책</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="title">📖 예수님의 소원(유스비전 첫째날 설교)</h1>
+        <button class="btn-music" id="musicToggle" aria-label="찬양" title="찬양 재생/정지">
+            ♪
+        </button>
+    </header>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <main class="main-content">
+        <div class="book-container">
+            <!-- 이미지 슬라이더 -->
+            <div class="image-container">
+                <div class="image-slider" id="imageSlider">
+                    <div class="image-slide active">
+                        <img src="assets/images/cover.jpg" alt="성경동화 표지" loading="lazy">
+                    </div>
+                    <div class="image-slide">
+                        <img src="assets/images/prayer.jpg" alt="기도하는 아이" loading="lazy">
+                    </div>
+                    <div class="image-slide">
+                        <img src="assets/images/page1.jpg" alt="집에 모인 사람들" loading="lazy">
+                    </div>
+                    <div class="image-slide">
+                        <img src="assets/images/page2.jpg" alt="지붕을 뚫는 네 명의 친구" loading="lazy">
+                    </div>
+                    <div class="image-slide">
+                        <img src="assets/images/page3.jpg" alt="예수님이 지붕 아래로 내려온 병자를 치료하는 모습" loading="lazy">
+                    </div>
+                    <div class="image-slide">
+                        <img src="assets/images/page4.jpg" alt="함께 기도하는 친구들" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 텍스트 콘텐츠 -->
+            <div class="text-container" id="textContainer">
+                <div class="text-page active">
+                    <h2 class="page-title cover-title handwriting-text">예수님의 소원 : 진짜 히어로는 누구일까?</h2>
+                    <div class="page-content center-align">
+                        <p><strong>가정예배를 위한 준비:</strong> 아이를 무릎에 앉히고 편안한 분위기를 만들어주세요. 오른쪽 위 음악 버튼(♪)을 눌러 찬양을 틀어놓고 이야기
+                            여행을 시작해 봅시다.</p>
+                    </div>
+                </div>
+
+                <div class="text-page">
+                    <h2 class="page-title">시작하며 드리는 기도</h2>
+                    <div class="page-content center-align">
+                        <p><em>(부모님이 아이의 손을 잡고 함께 기도해 주세요)</em></p>
+                        <br>
+                        <p>사랑하는 하나님,<br>
+                            오늘도 우리 가족이 모여 예배하게 하시니 감사합니다.<br>
+                            이제 네 명의 친구들 이야기를 들으려고 해요.<br>
+                            하나님의 말씀을 들을 때 우리 마음이 <strong>활짝</strong> 열리게 해주세요.<br>
+                            예수님의 이름으로 기도합니다. 아멘!</p>
+                    </div>
+                </div>
+
+                <div class="text-page">
+                    <div class="page-content">
+                        <p><em>(아이를 무릎에 앉히고 등을 부드럽게 토닥이며)</em></p>
+                        <p>우리 친구들, '히어로'가 무엇인지 알아요?<br>
+                            TV에 나오는 슈퍼맨처럼 힘이 센 사람일까요?</p>
+                        <p>아니에요! 진짜 히어로는 <strong>어려운 상황에서도 끝까지 포기하지 않는 사람</strong>이에요.<br>
+                            나의 소원을 지켜주고, 마음을 따뜻하게 안아주는 사람이지요.</p>
+                        <p>옛날, 가버나움이라는 마을에 예수님이 오셨어요.<br>
+                            소문을 들은 사람들이 예수님을 만나려고 구름 떼처럼 몰려들었어요.</p>
+                        <p><em>(사람이 많은 모습을 흉내내며)</em> "우와! 집 안에도 꽉 차고, 문 앞에도 발 디딜 틈이 없네!"</p>
+                        <p>예수님은 사람들에게 재미있는 하나님의 말씀을 들려주고 계셨어요.</p>
+                    </div>
+                </div>
+
+                <div class="text-page">
+                    <div class="page-content">
+                        <p>그때, 네 명의 친구들이 아픈 친구 한 명을 천에 눕혀서 영차영차 데려왔어요.<br>
+                            그 친구는 몸을 움직일 수 없는 아주 아픈 병에 걸려 있었거든요.</p>
+                        <p><em>(두 주먹을 꽉 쥐며)</em> "예수님께 가면 우리 친구가 분명 나을 수 있을 거야!"<br>
+                            친구들은 예수님의 능력을 굳게 <strong>믿었어요.</strong></p>
+                        <p>하지만 집에 도착해 보니 사람이 너무 많아서 예수님께 가까이 갈 수가 없었어요.<br>
+                            모통 사람이라면 "휴, 어쩔 수 없네. 다음에 와야겠다."라고 생각했을 거예요.</p>
+                        <p>하지만 네 명의 친구들은 포기하지 않았어요!<br>
+                            <em>(위쪽을 가리키며)</em> "우리, 지붕 위로 올라가 보자!"
+                        </p>
+                        <p>친구들은 지붕 위로 올라가, 예수님이 계신 곳 바로 위를 조심조심 열기 시작했어요.</p>
+                    </div>
+                </div>
+
+                <div class="text-page">
+                    <div class="page-content">
+                        <p>구멍이 뚫리자, 친구들은 밧줄로 아픈 친구를 예수님 앞쪽으로 살금살금 <strong>스윽-</strong> 내려보냈어요.</p>
+                        <p>예수님은 네 친구들의 엄청난 <strong>믿음</strong>과 따뜻한 <strong>사랑</strong>을 보셨어요.<br>
+                            그리고 병에 걸린 사람에게 다정하게 말씀하셨어요.</p>
+                        <p><em>(부드러운 목소리로)</em> "아들아, 네 죄가 용서받았다. 이제 일어나 걷거라!"</p>
+                        <p>그 순간, 놀라운 일이 일어났어요!<br>
+                            움직이지 못하던 친구가 <strong>벌떡!</strong> 일어나 성큼성큼 걷게 된 거예요.</p>
+                        <p>예수님은 친구의 아픈 몸만 고쳐주신 게 아니라, 마음의 병까지 깨끗하게 치료해 주셨어요.<br>
+                            네 명의 친구 덕분에, 아픈 친구는 예수님의 큰 사랑을 만나 구원받을 수 있었답니다.</p>
+                    </div>
+                </div>
+
+                <div class="text-page">
+                    <div class="page-content">
+                        <p><em>(아이를 꼭 껴안아 주며)</em></p>
+                        <p>우리 (아이 이름)도 알았나요?<br>
+                            네 명의 친구는 진짜 멋진 <strong>히어로</strong>였어요. 아픈 친구가 낫기를 바라는 예쁜 마음이 있었기 때문이에요.</p>
+                        <p>예수님의 소원은 더 많은 사람들이 구원받고 행복해지는 거예요.<br>
+                            친구를 혼자 내버려두지 않고, 따뜻하게 위로하고, 함께 기도해 주면, 우리도 예수님의 소원을 이뤄드리는 진짜 히어로가 될 수 있어요!</p>
+                        <p>예수님이 우리 (아이 이름)를 보며 이렇게 말씀하실 거예요.<br>
+                            "우와, (아이 이름)야! 너도 나의 멋진 히어로란다!"</p>
+                        <div class="highlight-box">
+                            <h3>📌 함께 나누는 질문</h3>
+                            <p>"우리 (아이 이름)는 다른 사람을 도와주는 예수님의 멋진 히어로가 되어본 적이 있나요?"<br>
+                                <em>(예: 친구에게 장난감 양보하기, 넘어진 동생 도와주기 등)</em>
+                            </p>
+                        </div>
+                        <div class="prayer-box">
+                            <h3>🙏 마무리 기도</h3>
+                            <p>사랑의 하나님, 네 명의 친구들처럼 따뜻한 사랑과 굳건한 믿음을 갖게 해주세요.<br>
+                                어려움에 처한 친구를 도와주고 예수님 사랑을 전하는 진짜 히어로가 되게 해주세요.<br>
+                                우리를 예수님의 기쁨이 되는 멋진 어린이로 자라게 해 주실 것을 믿으며, 예수님의 이름으로 기도드려요. 아멘!</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 네비게이션 버튼 -->
+        <div class="navigation">
+            <button class="nav-btn nav-prev" id="prevBtn" disabled aria-label="이전 페이지">
+                ‹
+            </button>
+            <div class="page-indicator" id="pageIndicator">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <button class="nav-btn nav-next" id="nextBtn" aria-label="다음 페이지">
+                ›
+            </button>
+        </div>
+    </main>
+
+    <!-- YouTube 찬양 플레이어 (숨김) -->
+    <div id="youtube-player"
+        style="position: fixed; bottom: -1000px; left: -1000px; pointer-events: none; width: 200px; height: 200px;">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
